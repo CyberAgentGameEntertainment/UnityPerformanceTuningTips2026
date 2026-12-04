@@ -45,10 +45,10 @@
 | 繁體中文 | [zh-hant](https://cyberagentgameentertainment.github.io/UnityPerformanceTuningTips2026/zh-hant/index.html) | [book-zh-hant-2026.pdf](output/pdf/book-zh-hant-2026.pdf) |
 
 ## 關於授權
-本儲存庫未套用任何授權條款，但受著作權法保護。  
-詳情請參考以下頁面。
+本儲存庫的內容採用[創用 CC 姓名標示-非商業性-禁止改作 4.0 國際授權條款 (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant)授權。  
+詳情請參閱 [LICENSE](LICENSE)。
 
-[Licensing a repository > Choosing the right license](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository#choosing-the-right-license)
+[![CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
 ## Copyright
 (C) 2026 CyberAgent, Inc.

@@ -32,10 +32,10 @@ Web版は [こちら](https://cyberagentgameentertainment.github.io/UnityPerform
 | 第4部 計測と自動化 | iOS標準の計測機能、デイリービルドの実機プロファイリングの自動化、本書の知見をAIコーディングエージェントのスキルへ変換する試み |
 
 ## ライセンスについて
-本リポジトリにはライセンスは適用していませんが、著作権法は適用されます。  
-詳しくは以下のページを参照してください。
+本リポジトリのコンテンツは[クリエイティブ・コモンズ 表示 - 非営利 - 改変禁止 4.0 国際 (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ja)の下に提供されています。  
+詳しくは[LICENSE](LICENSE)を参照してください。
 
-[Licensing a repository > Choosing the right license](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository#choosing-the-right-license)
+[![CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
 ## 翻訳版について
 日本語版を原本として、英語・韓国語・簡体字中国語・繁体字中国語の翻訳版を提供しています。翻訳版はAIによる翻訳をもとに作成しています。表現や内容に差異がある場合は日本語版を正としてください。

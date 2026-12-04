@@ -45,10 +45,10 @@
 | 繁體中文 | [zh-hant](https://cyberagentgameentertainment.github.io/UnityPerformanceTuningTips2026/zh-hant/index.html) | [book-zh-hant-2026.pdf](output/pdf/book-zh-hant-2026.pdf) |
 
 ## 라이선스에 대해
-이 저장소에는 라이선스를 적용하지 않았지만, 저작권법은 적용됩니다.  
-자세한 내용은 다음 페이지를 참고하세요.
+이 저장소의 콘텐츠는 [크리에이티브 커먼즈 저작자표시-비영리-변경금지 4.0 국제 라이선스 (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ko)에 따라 제공됩니다.  
+자세한 내용은 [LICENSE](LICENSE)를 참고하세요.
 
-[Licensing a repository > Choosing the right license](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository#choosing-the-right-license)
+[![CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
 ## Copyright
 (C) 2026 CyberAgent, Inc.

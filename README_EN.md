@@ -19,10 +19,10 @@ The English PDF is also available at [output/pdf/book-en-2026.pdf](output/pdf/bo
 The original edition is in Japanese. The English, Korean, Simplified Chinese, and Traditional Chinese editions are based on AI translation. If a translation differs from the Japanese edition, the Japanese edition takes precedence.
 
 ## About License
-This repository is not licensed, but copyright laws apply.  
-For more information, please refer to the following page for details.
+The contents of this repository are licensed under the [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/).  
+See [LICENSE](LICENSE) for details.
 
-[Licensing a repository > Choosing the right license](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository#choosing-the-right-license)
+[![CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
 ## Copyright
 (C) 2026 CyberAgent, Inc.
